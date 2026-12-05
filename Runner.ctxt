@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Runner
+comment1.params=
+comment1.target=Runner()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ checkMovement()
+comment4.params=
+comment4.target=void\ checkCollisions()
+comment5.params=
+comment5.target=void\ updateAnimation()
+comment6.params=
+comment6.target=int\ getScore()
+comment7.params=s
+comment7.target=void\ setScore(int)
+numComments=8

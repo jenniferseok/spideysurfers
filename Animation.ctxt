@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Animation
+comment1.params=speed\ filenames
+comment1.target=Animation(int,\ java.lang.String[])
+comment2.params=width\ height
+comment2.target=void\ scale(int,\ int)
+comment3.params=
+comment3.target=mayflower.MayflowerImage\ getCurrentImage()
+numComments=4
