@@ -1,9 +1,8 @@
 #BlueJ class context
+#Sun Dec 06 17:28:00 CST 2026
 comment0.target=MyMayflower
-comment1.params=
 comment1.target=MyMayflower()
-comment2.params=
-comment2.target=void\ init()
+comment2.target=void init()
 comment3.params=args
-comment3.target=void\ main(java.lang.String[])
+comment3.target=void main(java.lang.String[])
 numComments=4

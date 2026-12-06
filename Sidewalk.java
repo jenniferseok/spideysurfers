@@ -6,9 +6,6 @@ public class Sidewalk extends Actor {
         if (type == WorldType.CITY){
             img = new MayflowerImage("img/side_wall_red_brick.png");
         }
-        if (type == WorldType.DESERT){
-            img = new MayflowerImage("img/side_wall_desert_stone.png");
-        }
         else{
             img = new MayflowerImage("img/side_wall_snow_brick.png");
         }

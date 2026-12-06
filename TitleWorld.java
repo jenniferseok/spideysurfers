@@ -2,10 +2,9 @@ import mayflower.*;
 
 public class TitleWorld extends World {
     public TitleWorld() {
-        setBackground("img/snow_bg.png");
-        
-        showText("SUBWAY RUNNER", 250, 200, Color.YELLOW);
-        showText("Press SPACE to Start", 260, 300, Color.WHITE);
+        MayflowerImage background = new MayflowerImage("img/start_screen.png");
+        background.scale(getWidth(), getHeight());
+        setBackground(background);
     }
 
     public void act() {

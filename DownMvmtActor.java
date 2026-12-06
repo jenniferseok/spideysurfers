@@ -11,8 +11,6 @@ public class DownMvmtActor extends Actor
     }
     
     public void act(){
-        setLocation(getX(), getY() - 5);
-        setLocation(getX(), getY() + 5);
-
+        setLocation(getX(), getY() + 1);
     }
 }

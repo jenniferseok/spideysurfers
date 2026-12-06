@@ -1,6 +1,8 @@
 #BlueJ class context
+#Sun Dec 06 11:05:17 CST 2026
 comment0.target=Train
-comment0.text=\r\n\ Write\ a\ description\ of\ class\ Train\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
-comment1.params=
-comment1.target=Train()
-numComments=2
+comment0.text=\r\n Write a description of class Train here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=type
+comment1.target=Train(WorldType)
+comment2.target=void act()
+numComments=3

@@ -1,5 +1,7 @@
 #BlueJ class context
+#Sat Dec 05 16:07:56 CST 2026
 comment0.target=Sidewalk
-comment1.params=
-comment1.target=void\ act()
-numComments=2
+comment1.params=type
+comment1.target=Sidewalk(WorldType)
+comment2.target=void act()
+numComments=3
