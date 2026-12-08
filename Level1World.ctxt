@@ -1,9 +1,12 @@
 #BlueJ class context
-#Sun Dec 06 17:28:00 CST 2026
+#Mon Dec 07 22:16:44 CST 2026
 comment0.target=Level1World
-comment1.target=Level1World()
+comment1.params=type
+comment1.target=Level1World(WorldType)
 comment2.target=void buildWorld()
 comment3.target=int getTrainSpeed()
 comment4.target=void trainSet()
-comment5.target=void act()
-numComments=6
+comment5.params=lane y hasRamp
+comment5.target=void addTrain(int, int, boolean)
+comment6.target=void act()
+numComments=7

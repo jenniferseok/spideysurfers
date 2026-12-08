@@ -1,8 +1,11 @@
 #BlueJ class context
-#Sun Dec 06 11:05:17 CST 2026
+#Mon Dec 07 21:24:34 CST 2026
 comment0.target=Train
-comment0.text=\r\n Write a description of class Train here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
 comment1.params=type
 comment1.target=Train(WorldType)
-comment2.target=void act()
-numComments=3
+comment2.params=type hasRamp
+comment2.target=Train(WorldType, boolean)
+comment3.params=car
+comment3.target=mayflower.MayflowerImage addFrontRamp(mayflower.MayflowerImage)
+comment4.target=void act()
+numComments=5

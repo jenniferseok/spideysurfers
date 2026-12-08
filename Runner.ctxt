@@ -1,12 +1,15 @@
 #BlueJ class context
-#Sun Dec 06 12:16:42 CST 2026
+#Mon Dec 07 22:16:44 CST 2026
 comment0.target=Runner
 comment1.target=Runner()
 comment2.target=void act()
 comment3.target=void checkMovement()
 comment4.target=void checkCollisions()
 comment5.target=void updateAnimation()
-comment6.target=int getScore()
-comment7.params=s
-comment7.target=void setScore(int)
-numComments=8
+comment6.target=int getLives()
+comment7.target=int getScore()
+comment8.params=s
+comment8.target=void setScore(int)
+comment9.params=l
+comment9.target=void setLives(int)
+numComments=10

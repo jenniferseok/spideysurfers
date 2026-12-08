@@ -8,8 +8,11 @@ public class TitleWorld extends World {
     }
 
     public void act() {
-        if (Mayflower.isKeyDown(Keyboard.KEY_SPACE)) {
-            Mayflower.setWorld(new Level1World());
+        if (Mayflower.isKeyDown(Keyboard.KEY_1)) {
+            Mayflower.setWorld(new Level1World(WorldType.CITY));
+        }
+        if (Mayflower.isKeyDown(Keyboard.KEY_2)) {
+            Mayflower.setWorld(new Level1World(WorldType.SNOW));
         }
     }
 }

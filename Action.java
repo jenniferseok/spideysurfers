@@ -1,0 +1,3 @@
+public enum Action {
+    RUNNING, JUMPING, SLIDING, WEB_SHOOTING, FALLING
+}

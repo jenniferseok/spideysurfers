@@ -6,7 +6,6 @@ public class Level1World extends World {
     private static final int LANE_CHANGE_GAP = 110 + 24 * MAX_TRAIN_SPEED;
     private String[][] tiles;
     private Runner player;
-    public WorldType type = WorldType.CITY;
     private int rowsLeft = 0;
     private boolean shortSet;
     private int ticks = 0;
@@ -15,9 +14,11 @@ public class Level1World extends World {
     private int openLane = (int) (Math.random() * 3);
     private int soloRow;
     private int stagger;
+    private WorldType type;
 
-    public Level1World() {
-        setPaintOrder(Sidewalk.class, Railway.class,Train.class, Runner.class);
+    public Level1World(WorldType type) {
+        this.type = type;
+        setPaintOrder(Sidewalk.class, Railway.class, Train.class, Ramp.class, Runner.class);
         if (type == WorldType.CITY){
             setBackground("img/city_bg.png");
         }
@@ -78,15 +79,13 @@ public class Level1World extends World {
         }
 
         boolean hasRamp = firstRow && Math.random() < 0.33;
-        Train train = new Train(type, hasRamp);
-        int length = train.getHeight();
+        int length = Train.CAR_LENGTH + (hasRamp ? Ramp.LENGTH : 0);
         int spawnY = -length - spawnDist - speed;
-        addObject(train, 72 + 64 * leadLane, spawnY);
+        addTrain(leadLane, spawnY, hasRamp);
         boolean hasSecond = rowsLeft != soloRow;
         if (hasSecond) {
             int otherLane = 3 - openLane - leadLane;
-            addObject(new Train(type, hasRamp), 72 + 64 * otherLane,
-                    spawnY - stagger);
+            addTrain(otherLane, spawnY - stagger, hasRamp);
         }
         rowsLeft--;
         int gap = !shortSet && Math.random() < 0.5 ? CAR_GAP : 0;
@@ -97,16 +96,25 @@ public class Level1World extends World {
     }
     
 
+    private void addTrain(int lane, int y, boolean hasRamp) {
+        int x = 72 + 64 * lane;
+        addObject(new Train(type), x, y);
+        if (hasRamp) {
+            addObject(new Ramp(), x, y + Train.CAR_LENGTH);
+        }
+    }
+
     public void act() {
         showText("Score: " + player.getScore(), 20, 30, Color.WHITE);
+        showText("Score: " + player.getLives(), 20, 60, Color.WHITE);
 
-        if (player.getX() > 750) {
+       /** if (player.getX() > 750) {
             Mayflower.setWorld(new Level2World(player.getScore()));
         }
         
         if (player.getY() > 600) {
             Mayflower.setWorld(new GameOverWorld(false, player.getScore()));
-        }
+        } **/
         
         trainSet();
 
