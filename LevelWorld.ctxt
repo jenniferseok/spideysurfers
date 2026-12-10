@@ -1,0 +1,17 @@
+#BlueJ class context
+#Thu Dec 10 02:36:18 CST 2026
+comment0.target=LevelWorld
+comment1.params=type tiles startSpeed maxSpeed speedUpTicks
+comment1.target=LevelWorld(WorldType, char[][], int, int, int)
+comment2.target=LevelWorld newRun()
+comment3.params=tiles
+comment3.target=void buildWorld(char[][])
+comment4.target=int getTrainSpeed()
+comment5.target=void trainSet()
+comment6.params=lane y ramp roofCoins
+comment6.target=void addTrain(int, int, boolean, boolean)
+comment7.params=lane y onRoof
+comment7.target=void spawnCoins(int, int, boolean)
+comment8.target=void startWebWin()
+comment9.target=void act()
+numComments=10

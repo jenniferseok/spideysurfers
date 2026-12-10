@@ -22,9 +22,14 @@ public class Animation {
         }
     }
 
+    public MayflowerImage getFrame(int index) {
+        return frames[index];
+    }
+
     public MayflowerImage getCurrentImage() {
         counter++;
         if (counter >= delay) {
+            // go back to the first frame after the last one
             currentFrame = (currentFrame + 1) % frames.length;
             counter = 0;
         }

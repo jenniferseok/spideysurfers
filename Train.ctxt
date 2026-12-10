@@ -1,11 +1,7 @@
 #BlueJ class context
-#Mon Dec 07 21:24:34 CST 2026
 comment0.target=Train
 comment1.params=type
 comment1.target=Train(WorldType)
-comment2.params=type hasRamp
-comment2.target=Train(WorldType, boolean)
-comment3.params=car
-comment3.target=mayflower.MayflowerImage addFrontRamp(mayflower.MayflowerImage)
-comment4.target=void act()
-numComments=5
+comment2.params=
+comment2.target=void\ act()
+numComments=3

@@ -13,20 +13,4 @@ public class Train extends DownMvmtActor {
         car.scale(WIDTH, CAR_LENGTH);
         setImage(car);
     }
-
-    public void act() {
-        if (getWorld() == null) {
-            return;
-        }
-
-        int speed = 1;
-        if (getWorld() instanceof Level1World) {
-            speed = ((Level1World) getWorld()).getTrainSpeed();
-        }
-        setLocation(getX(), getY() + speed);
-
-        if (getY() >= 600) {
-            getWorld().removeObject(this);
-        }
-    }
 }
